@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature convertor</title>
+    <link rel="stylesheet" href="style.css" >
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="container">
+        <div class="grade">
+            <div id="banner">
+                <p class="emoji">🥶</p>
+                <p class="stare">Inghet</p>
+            </div>
+            <div id="carduri">
+                <div class="temp cel">
+                    <div id="grade_c">
+                        <p><b>Celsius</b></p>
+                        <p>🌡️</p>
+                    </div>
+                    <div id="convertor_c">
+                        <input type="number" class="scris" placeholder="0" id="celsius">
+                    </div>
+                    <p class="simbol">°C</p>
+                    <div class="date">
+                        <p>Punctul de îngheț: 0°C</p>
+                        <p>Punctul de fierbere: 100°C</p>
+                    </div>
+                </div>
+                <div class="temp fah">
+                    <div id="grade_c">
+                        <p><b>Fahrenheit</b></p>
+                        <p>🌡️</p>
+                    </div>
+                    <div id="convertor_c">
+                        <input type="number" class="scris" placeholder="32.00" id="fahrenheit">
+                    </div>
+                    <p class="simbol">°F</p>
+                    <div class="date">
+                        <p>Punctul de îngheț: 32°F</p>
+                        <p>Punctul de fierbere: 212°F</p>
+                    </div>
+                </div>
+                <div class="temp kelvin" >
+                    <div id="grade_c">
+                        <p><b>Kelvin</b></p>
+                        <p>🌡️</p>
+                    </div>
+                    <div id="convertor_c">
+                        <input type="number" class="scris" placeholder="273.15" id="kelvin">
+                    </div>
+                    <p class="simbol">K</p>
+                    <div class="date">
+                        <p>Punctul de îngheț: 273.15K</p>
+                        <p>Punctul de fierbere: 373.15K</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container_2">
+                <h2>📐 Formule de conversie:</h2>
+                <div class="formule">
+                    <div class="formula" id="f1">
+                        <p><b>°F = </b>(°C × 9/5) + 32</p>
+                    </div>
+                    <div class="formula" id="f2">
+                        <p><b>°C = </b>(°F - 32) × 5/9</p>
+                    </div>
+                    <div class="formula" id="f3">
+                        <p><b>K = </b>°C + 273.15</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
